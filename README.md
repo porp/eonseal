@@ -18,6 +18,8 @@ eonseal encrypt -r alice.pub -o notes.txt.age notes.txt
 eonseal decrypt -o notes.txt notes.txt.age      # asks for your passphrase
 ```
 
+Refresh it.
+
 | Command | What it does |
 |---|---|
 | `eonseal keygen [-o id.eonseal] [--pub id.pub] [--force]` | Creates an identity, saves it encrypted with a passphrase you type twice, and writes the public key file. Prints both paths and the fingerprint. |
