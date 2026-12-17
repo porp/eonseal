@@ -18,7 +18,7 @@ eonseal encrypt -r alice.pub -o notes.txt.age notes.txt
 eonseal decrypt -o notes.txt notes.txt.age      # asks for your passphrase
 ```
 
-Refresh it.
+Refresh it. !
 
 | Command | What it does |
 |---|---|
